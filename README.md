@@ -448,3 +448,10 @@ Pin specific tags to avoid unexpected breaking updates.
 Review image contents before running in production.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## ⚙️ Workflow
+Test flow in staging environment first.
+Backup your flow definitions.
+## 📄 License
+Apache-2.0
